@@ -1,0 +1,6 @@
+{
+  "name": "Vertical Scrolling Shooter",
+  "description": "A highly polished, vertical scrolling space shooter game built with Canvas, featuring custom ship classes, upgrades, multiple enemy types, boss fights, audio synthesizers, and particle effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
